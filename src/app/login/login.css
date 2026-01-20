@@ -1,0 +1,7 @@
+@media (max-width: 576px) {
+  .login {
+    background-size: contain;
+    background-position: top center;
+   
+  }
+}
